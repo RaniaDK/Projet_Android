@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Location_Voiture</string>
+    <string name="welcome"> Bienvenue </string>
+    <string name="gerer_voitures">Gérer les Voitures</string>
+    <string name="gerer_clients">Gérer les Clients</string>
+    <string name="gerer_location">Gérer les Locations</string>
+    <string name="ajouter">Ajouter</string>
+    <string name="modifier">Modifier</string>
+    <string name="supprimer">Supprimer</string>
+    <string name="marque">Marque - Modèle</string>
+    <string name="annee">Année</string>
+    <string name="retour">Retour</string>
+    <string name="email">email@example.com</string>
+    <string name="nom_prenom">Nom Prénom</string>
+    <string name="num">12345678</string>
+    <string name="date_debut">Date début</string>
+    <string name="nom">Nom du client</string>
+    <string name="date_fin">Date fin</string>
+    <string name="toyota_corolla">Toyota - Corolla</string>
+    <string name="ann_e_2020">Année : 2020</string>
+    <string name="prix_450_dt">Prix : 450 DT</string>
+    <string name="disponible">Disponible</string>
+    <string name="mod_le">Modèle</string>
+    <string name="voiture_reservee">Voiture réservée ?</string>
+    <string name="prix">Prix</string>
+    <string name="nom_du_client">Nom du client</string>
+    <string name="client_voiture">Client - Voiture</string>
+    <string name="du_xx_xx_au_xx_xx">Du XX/XX au XX/XX</string>
+
+
+</resources>
